@@ -1,21 +1,116 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Quantum Visual Lab
 
-# Run and deploy your AI Studio app
+Quantum Visual Lab is an interactive React and TypeScript application for learning core quantum computing concepts through visual experimentation. The project runs entirely in the browser and includes a lightweight custom quantum simulation engine for state evolution, gate operations, probability analysis, and Bloch sphere visualization.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/a7eb672b-9dd5-4efa-8804-4661e0bc80a7
+This project is designed as an educational lab for exploring foundational quantum mechanics and quantum computing topics without requiring Python, Qiskit, or a backend simulation service.
 
-## Run Locally
+Users can interact with guided modules covering:
 
-**Prerequisites:**  Node.js
+- Single qubit gates
+- Superposition
+- Bloch sphere rotations
+- Entanglement
+- Bell states
+- Quantum measurement and shot-based sampling
+- Deutsch-Jozsa algorithm
 
+## Key Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# Quantum-Visual-Lab
+- Interactive module-based learning experience with theory and experiment views
+- Browser-based quantum state simulation implemented in TypeScript
+- Real-time 3D Bloch sphere rendering using `three.js` and React Three Fiber
+- Measurement probability charts and result visualizations using `recharts`
+- Responsive layout with mobile sidebar navigation
+- Clean, self-contained frontend architecture built on Vite and React 19
+
+## Tech Stack
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- three.js
+- `@react-three/fiber`
+- `@react-three/drei`
+- Recharts
+- Lucide React
+
+## Local Development
+
+### Prerequisites
+
+- Node.js 18+ recommended
+- npm
+
+### Setup
+
+```bash
+npm install
+```
+
+### Run the app
+
+```bash
+npm run dev
+```
+
+The development server runs on `http://localhost:3000`.
+
+## Available Scripts
+
+```bash
+npm run dev
+```
+
+Starts the Vite development server.
+
+```bash
+npm run build
+```
+
+Creates a production build in `dist/`.
+
+```bash
+npm run preview
+```
+
+Serves the production build locally for verification.
+
+```bash
+npm run lint
+```
+
+Runs TypeScript type checking with `tsc --noEmit`.
+
+## Project Structure
+
+```text
+src/
+  components/   Shared UI building blocks
+  lib/          Quantum math engine and utility functions
+  modules/      Interactive learning modules
+  App.tsx       Main module router
+  main.tsx      Application entry point
+```
+
+## Quantum Engine
+
+The core simulator in `src/lib/quantum.ts` provides:
+
+- Complex number operations
+- Matrix and vector multiplication
+- Tensor products for multi-qubit systems
+- Common single- and two-qubit gates
+- State probability calculations
+- Bloch sphere coordinate projection
+
+## Notes
+
+- The main application experience is client-side and does not require a backend to run locally.
+- An example environment file is included as `.env.example`, but the current UI modules are centered on local browser-based simulation.
+
+## Author
+
+Built by Amritesh.
